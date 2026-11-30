@@ -15,6 +15,6 @@
 - `grok-4-1-fast-reasoning`
 
 ## Judges
-- `gpt-5.4-mini`
+- `gpt-5-mini` (listed as `gpt-5.4-mini` in an earlier version of this file; see the Errata in the README)
 - `claude-haiku-4-5`
 - `gemini-2.5-flash-lite`

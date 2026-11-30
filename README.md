@@ -187,6 +187,11 @@ At this stage it includes:
 
 It does **not** currently include curated summary tables or postprocessed aggregate datasets. Those can be added later without changing the role of this repository as the canonical raw artifact package for the WIARC 2026 experiment.
 
+## Errata
+
+- **OpenAI judge model.** The OpenAI judge of the panel was `gpt-5-mini`, as recorded in the frozen profiles and in all 750 `request.json` files. `reproducibility/versions.md` (now corrected) and the conference paper (Section 3.4) name it `gpt-5.4-mini`, which is incorrect.
+- **Huawei platform label.** The `device.platform` field of the five Huawei scenarios reads `VRP 8`, but the device model of the same scenarios (`S5735-L48T4X-A1`) runs VRP V200 (VRP 5.x), not VRP 8 (V800, YunShan). The field was sent to the translator and judge models as part of the device metadata in every run of the WIARC 2026 campaign, so it is kept unchanged here to preserve the scenarios exactly as executed; when reusing the scenarios, read `VRP 8` as the VRP V200 release line of the S5735 series.
+
 ## Citation
 
 If you use this repository, please cite the corresponding paper available in:
